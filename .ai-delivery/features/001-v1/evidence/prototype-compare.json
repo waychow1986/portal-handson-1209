@@ -1,0 +1,38 @@
+{
+  "390": {
+    "prototype": {
+      "top": 794,
+      "bottom": 844,
+      "fs": "14px",
+      "pad": "16px/16px"
+    },
+    "live": {
+      "top": 794,
+      "bottom": 844,
+      "fs": "14px",
+      "pad": "16px/16px"
+    }
+  },
+  "1440": {
+    "prototype": {
+      "top": 850,
+      "bottom": 900,
+      "fs": "14px",
+      "pad": "16px/16px"
+    },
+    "live": {
+      "top": 850,
+      "bottom": 900,
+      "fs": "14px",
+      "pad": "16px/16px"
+    }
+  },
+  "lf003": {
+    "sampleFs": "16px",
+    "sampleColor": "rgb(51, 51, 51)",
+    "footerFs": "14px",
+    "footerColor": "rgb(51, 51, 51)",
+    "sampleGlyphH": 20,
+    "footerGlyphH": 17
+  }
+}
