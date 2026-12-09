@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>功能走查</title><!-- 待定：浏览器标签页标题 -->
+<title>功能走查</title><!-- 已定（第 2 轮） -->
 <link rel="stylesheet" href="proto.css">
 <style>
   /* 首页本身的样式 */
@@ -11,13 +11,13 @@
   body{
     display:flex;flex-direction:column;min-height:100vh;
     font-size:16px;              /* 正文 16px（意图 AC4） */
-    font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; /* 待定：字体 */
-    color:#333;background:#fff;  /* 待定：正文颜色与背景色 */
+    font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; /* 已定：系统默认中文字体 */
+    color:#333;background:#fff;  /* 已定：白底、文字 #333 */
   }
   main{flex:1 0 auto}            /* 首页没有其他内容，主体留空 */
   .copyright{
     flex-shrink:0;
-    margin:0;padding:16px 0;     /* 待定：与窗口底边的留白 */
+    margin:0;padding:16px 0;     /* 已定：上下各 16px */
     text-align:center;           /* 居中（意图 AC3） */
     font-size:14px;              /* 比正文小一号（意图 AC4） */
     color:inherit;               /* 沿用正文颜色（意图假设） */
@@ -33,10 +33,10 @@
   原型标注（上线时不存在）<button type="button" onclick="this.parentNode.classList.toggle('hidden')">收起/展开</button>
   <p>这是首页的实际样子：只有底部一行版权说明，内容不满一屏，所以贴在窗口最底部。</p>
   <ul>
-    <li><b class="tbd">待定</b>标签页标题：“功能走查”</li>
-    <li><b class="tbd">待定</b>白底，文字 #333</li>
-    <li><b class="tbd">待定</b>系统默认字体</li>
-    <li><b class="tbd">待定</b>版权说明上下各留 16px</li>
+    <li><b class="tbd" style="background:#2e7d32">已定</b>标签页标题：“功能走查”</li>
+    <li><b class="tbd" style="background:#2e7d32">已定</b>白底，文字 #333</li>
+    <li><b class="tbd" style="background:#2e7d32">已定</b>系统默认字体</li>
+    <li><b class="tbd" style="background:#2e7d32">已定</b>版权说明上下各留 16px</li>
   </ul>
   <p><a href="index.html">← 返回原型说明</a> · <a href="long.html">看内容超过一屏时</a></p>
 </aside>
