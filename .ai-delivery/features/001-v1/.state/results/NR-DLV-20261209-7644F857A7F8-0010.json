@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "stepId": "spec",
+  "result": "done",
+  "summary": "写出首页底部版权说明的产品规格：13 条功能需求、6 条验收标准（覆盖意图 AC1–AC5 与原型第 2 轮已定的 4 条规则）、5 个观感检查点，无待决问题。",
+  "asks": [],
+  "outputs": [".ai-delivery/features/001-v1/spec.md"]
+}
