@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "stepId": "implement",
+  "result": "done",
+  "summary": "按编码计划实现了静态首页（底部一行居中 14px 的“© 2026 功能走查”，正文 16px）、nginx 配置与非 root 镜像，没有偏离计划。测试先行：开发者测试在实现前 12/12 失败、实现后 12/12 通过（约 1 秒）；静态检查与构建检查通过（各不到 1 秒）；新写的端到端用例对着本机静态服务 11/11 通过（约 1 秒），不设 AIDH_SERVICE_WEB_URL 时按约定直接失败；6 种变异实现都被对应检查发现。没有运行的：nginx 与镜像构建（Pod 内没有 Docker/nginx，计划风险 R1/R2），以及对着测试环境的端到端运行（第 8 步）。未设 integrationTests（计划没有）。截图 LF-001/002/003/005 已查看，与原型一致。",
+  "asks": [],
+  "outputs": [
+    "web/public/index.html",
+    "web/nginx/default.conf",
+    "web/Dockerfile",
+    "tests/support/static-server.cjs",
+    "tests/support/home-checks.cjs",
+    "tests/unit/home.test.cjs",
+    "tests/e2e/home.e2e.test.cjs",
+    ".ai-delivery/features/001-v1/reports/implementation.md",
+    ".ai-delivery/features/001-v1/reports/screenshots/LF-001.png",
+    ".ai-delivery/features/001-v1/reports/screenshots/LF-002.png",
+    ".ai-delivery/features/001-v1/reports/screenshots/LF-003.png",
+    ".ai-delivery/features/001-v1/reports/screenshots/LF-005.png"
+  ]
+}
