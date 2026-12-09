@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "stepId": "prototype",
+  "result": "continue",
+  "reply": "第 1 轮原型已完成，入口：.ai-delivery/features/002-v1/prototype/index.html（浏览器直接打开）。\n\n改了什么：\n- 新建首页 home.html：自上而下为正文一行（暂定“这是核验编号走查项目的首页。”）、欢迎语“欢迎体验功能走查”（居中、字号与正文相同、样式沿用正文）、版权说明“© 2026 核验编号走查”；没有导航、图片、链接。\n- 新建 home-stacked.html，只用来对比布局（见问题 R3），不是交付中的另一个页面。\n- index.html 是走查入口：并排展示桌面宽度、手机宽度和备选布局，旁边列出验收标准对照和待定规则。标注只放在入口页，首页本身仍然只有三项内容，符合 AC1。\n- 这个页面没有为空、出错或数据很多的状态；窄屏时文字自动换行，并保持居中。\n\n以下规则原型里有、意图里没有，请决定：\nR1 浏览器标签页的标题：推荐“核验编号走查”（已画出）；备选：“首页”或“首页 - 核验编号走查”。\nR2 正文那一行的对齐：推荐和欢迎语一样居中（已画出）；备选：左对齐。\nR3 纵向布局：推荐正文放在上方，欢迎语和版权说明作为页脚贴在页面底部（已画出）；备选 A：三项紧挨着排在页面上部（已画出，见 home-stacked.html）。\nR4 正文字号（欢迎语跟它相同）：推荐 16px（已画出）；备选：14px 或 18px。\n\n另外，正文文字目前用意图假设 3 的暂定文字；如果要换，请一并告诉我。",
+  "summary": "第 1 轮原型：最简首页（正文、居中欢迎语、版权说明），附走查入口和 4 条待定规则。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/002-v1/prototype/index.html",
+    ".ai-delivery/features/002-v1/prototype/home.html",
+    ".ai-delivery/features/002-v1/prototype/home-stacked.html",
+    ".ai-delivery/features/002-v1/prototype/ROUNDS.md"
+  ],
+  "prototype": {
+    "entry": "prototype/index.html",
+    "round": 1,
+    "commitSha": null,
+    "newRules": [
+      {
+        "rule": "R1 浏览器标签页标题为“核验编号走查”",
+        "drawn": true
+      },
+      {
+        "rule": "R2 正文那一行水平居中（与欢迎语一致）",
+        "drawn": true
+      },
+      {
+        "rule": "R3 纵向布局：欢迎语与版权说明作为页脚贴页面底部（备选：三项紧挨排在上部）",
+        "drawn": true
+      },
+      {
+        "rule": "R4 正文字号 16px，欢迎语字号与之相同",
+        "drawn": true
+      }
+    ]
+  }
+}

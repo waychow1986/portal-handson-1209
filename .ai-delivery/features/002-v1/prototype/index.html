@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>原型走查 · 首页加一行欢迎语（第 1 轮）</title>
+<style>
+  body { margin: 0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 14px; color: #1f2329; background: #f2f3f5; }
+  header { background: #1f2329; color: #fff; padding: 12px 20px; }
+  header h1 { margin: 0; font-size: 16px; }
+  header p { margin: 4px 0 0; color: #c9cdd4; font-size: 12px; }
+  .wrap { display: flex; gap: 20px; padding: 20px; align-items: flex-start; flex-wrap: wrap; }
+  .col { display: flex; flex-direction: column; gap: 8px; }
+  .label { font-weight: 600; }
+  .label small { font-weight: normal; color: #646a73; }
+  iframe { background: #fff; border: 1px solid #dee0e3; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+  .desktop { width: 720px; height: 460px; }
+  .mobile { width: 375px; height: 460px; }
+  aside { flex: 1; min-width: 300px; background: #fff; border: 1px solid #dee0e3; border-radius: 6px; padding: 16px 20px; }
+  aside h2 { font-size: 15px; margin: 0 0 8px; }
+  aside h2:not(:first-child) { margin-top: 20px; }
+  .tbd { display: inline-block; background: #fff3e0; color: #c25e00; border: 1px solid #ffb35c; border-radius: 3px; padding: 0 6px; font-size: 12px; margin-right: 4px; }
+  .ok { display: inline-block; background: #e8f7ee; color: #1a7f45; border-radius: 3px; padding: 0 6px; font-size: 12px; margin-right: 4px; }
+  ul { padding-left: 18px; margin: 6px 0; } li { margin: 6px 0; line-height: 1.6; }
+  a { color: #3370ff; }
+</style>
+</head>
+<body>
+<header>
+  <h1>原型走查：首页加一行欢迎语 · 第 1 轮</h1>
+  <p>本页是走查外壳，只用来并排展示与标注；真正的首页是下方框内的页面（<a href="home.html" style="color:#9fc0ff">单独打开首页</a>），首页本身只有三项内容，不放任何标注。</p>
+</header>
+<div class="wrap">
+  <div class="col">
+    <div class="label">首页 · 桌面宽度 <small>（推荐做法：欢迎语与版权说明贴页面底部）</small></div>
+    <iframe class="desktop" src="home.html" title="首页桌面宽度"></iframe>
+    <div class="label">备选 A · 三项紧挨排在上部 <small>（<a href="home-stacked.html">单独打开</a>，对应待定 R3 的备选）</small></div>
+    <iframe class="desktop" src="home-stacked.html" title="首页备选布局" style="height:260px"></iframe>
+  </div>
+  <div class="col">
+    <div class="label">首页 · 手机宽度 375px</div>
+    <iframe class="mobile" src="home.html" title="首页手机宽度"></iframe>
+  </div>
+  <aside>
+    <h2>对照意图的验收标准</h2>
+    <ul>
+      <li><span class="ok">AC1</span>首页可见内容只有：正文一行、欢迎语、版权说明；无导航、图片、链接。</li>
+      <li><span class="ok">AC2</span>版权说明：“© 2026 核验编号走查”。</li>
+      <li><span class="ok">AC3/AC4</span>“欢迎体验功能走查”单独一行，紧贴在版权说明正上方，中间无其他内容。</li>
+      <li><span class="ok">AC5</span>欢迎语水平居中。</li>
+      <li><span class="ok">AC6</span>欢迎语字号与正文相同，颜色、字重沿用正文（假设 2）。</li>
+      <li><span class="ok">AC7</span>只有首页一个页面；备选 A 仅供比较布局，不是另一个页面。</li>
+      <li>正文文字“这是核验编号走查项目的首页。”为意图假设 3 的暂定文字；版权说明小一号灰字按意图假设 4 的通行做法。</li>
+    </ul>
+    <h2>原型里出现、意图没有的规则</h2>
+    <ul>
+      <li><span class="tbd">待定 R1</span>浏览器标签页标题：推荐“核验编号走查”。（已画出）</li>
+      <li><span class="tbd">待定 R2</span>正文那一行的对齐：推荐与欢迎语一样居中。（已画出）</li>
+      <li><span class="tbd">待定 R3</span>纵向布局：推荐正文在上方，欢迎语 + 版权说明贴页面底部（页脚）；备选 A 为三项紧挨排在上部。（两种都已画出）</li>
+      <li><span class="tbd">待定 R4</span>正文字号（欢迎语随之相同）：推荐 16px。（已画出）</li>
+    </ul>
+    <h2>关键状态说明</h2>
+    <ul>
+      <li>首页是写死的静态内容，没有加载、为空、出错或数据很多的状态；窄屏下文字自动换行并保持居中（见手机宽度）。</li>
+    </ul>
+  </aside>
+</div>
+</body>
+</html>

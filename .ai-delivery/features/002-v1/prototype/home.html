@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 待定规则 R1：浏览器标签页标题，推荐“核验编号走查” -->
+<title>核验编号走查</title>
+<style>
+  html, body { height: 100%; margin: 0; }
+  body {
+    /* 待定规则 R4：正文字号推荐 16px；欢迎语沿用正文样式（意图假设 2） */
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    font-size: 16px; line-height: 1.6; color: #1f2329; background: #fff;
+    display: flex; flex-direction: column; min-height: 100%;
+  }
+  /* 待定规则 R3：正文在上方主体区，欢迎语 + 版权说明固定在页面底部 */
+  main { flex: 1; padding: 48px 16px; }
+  /* 待定规则 R2：正文一行也居中 */
+  .body-line { margin: 0; text-align: center; }
+  footer { padding: 16px 16px 24px; }
+  /* 欢迎语：居中，字号与正文相同，样式沿用正文（AC5、AC6） */
+  .welcome { margin: 0; text-align: center; font-size: 16px; color: inherit; font-weight: inherit; }
+  /* 版权说明样式按通行做法（意图假设 4）：小一号、灰色、居中 */
+  .copyright { margin: 4px 0 0; text-align: center; font-size: 13px; color: #8f959e; }
+</style>
+</head>
+<body>
+  <main>
+    <p class="body-line">这是核验编号走查项目的首页。</p>
+  </main>
+  <footer>
+    <p class="welcome">欢迎体验功能走查</p>
+    <p class="copyright">© 2026 核验编号走查</p>
+  </footer>
+</body>
+</html>
