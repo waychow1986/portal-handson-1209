@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "stepId": "system-current",
+  "result": "done",
+  "summary": "分支上原无系统现状，按发布后的代码新建 .ai-delivery/system-current.md，记录首页静态站点（nginx 非 root 镜像）的模块、技术栈、接口、配置、命令、测试约定与只供测试的入口，每条带出处。",
+  "asks": [],
+  "outputs": [".ai-delivery/system-current.md"]
+}
