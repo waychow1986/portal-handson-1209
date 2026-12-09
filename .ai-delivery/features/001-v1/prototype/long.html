@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>功能走查（示意：内容超过一屏）</title>
+<link rel="stylesheet" href="proto.css">
+<style>
+  html,body{height:100%;margin:0}
+  body{display:flex;flex-direction:column;min-height:100vh;font-size:16px;
+    font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:#333;background:#fff}
+  main{flex:1 0 auto}
+  .copyright{flex-shrink:0;margin:0;padding:16px 0;text-align:center;font-size:14px;color:inherit}
+  /* 仅示意用的占位内容 */
+  .filler{height:2200px;margin:16px;border:2px dashed #ccc;border-radius:6px;
+    background:repeating-linear-gradient(#fafafa 0 80px,#f0f0f0 80px 160px);
+    display:flex;align-items:flex-start;justify-content:center;padding-top:40px;color:#999;box-sizing:border-box}
+</style>
+</head>
+<body>
+<main><div class="filler">示意占位：假设首页将来内容很长（本次首页并没有这些内容）↓ 向下滚动</div></main>
+<footer class="copyright">© 2026 功能走查</footer>
+
+<aside class="proto-note">
+  原型标注（上线时不存在）<button type="button" onclick="this.parentNode.classList.toggle('hidden')">收起/展开</button>
+  <p>示意内容超过一屏时：版权说明在全部内容之后，滚到页面末尾才看到，随页面滚动，不固定在窗口底部（意图 AC2）。本次首页不会出现这种情况，此页只用来检查行为。</p>
+  <p><a href="index.html">← 返回原型说明</a> · <a href="home.html">看首页实际样子</a></p>
+</aside>
+</body>
+</html>

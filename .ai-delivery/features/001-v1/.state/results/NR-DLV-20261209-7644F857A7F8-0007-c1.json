@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "stepId": "prototype",
+  "result": "continue",
+  "reply": "原型第 1 轮已完成。打开 `prototype/index.html` 即可看到两个画面：\n\n- ① 首页实际样子（home.html）：页面上只有一行“© 2026 功能走查”，水平居中、14px（正文 16px），内容不满一屏，所以贴在浏览器窗口最底部。\n- ② 示意：内容超过一屏时（long.html）：用占位块把页面撑长，版权说明在全部内容之后，滚到末尾才看到、随页面滚动，不固定在窗口底部。本次首页实际不会出现这种情况，此页只用来检查 AC2。\n\n页面上的黄色框是原型标注，可收起，上线时不存在。\n\n以下是意图里没写、原型先按推荐做法画出的规则，请逐条确认：\n\n1. 浏览器标签页标题？推荐：“功能走查”。备选：“首页”；留空（浏览器显示文件名/地址）。\n2. 页面背景色与正文颜色（版权说明沿用正文颜色）？推荐：白底、文字 #333 深灰。备选：白底纯黑 #000；浅灰底 #f5f5f5、文字 #333。\n3. 字体？推荐：系统默认中文字体（苹方 / 微软雅黑等）。备选：浏览器默认字体（通常是宋体类衬线字体）。\n4. 版权说明与窗口底边的留白？推荐：上下各 16px。备选：上下各 8px；0（紧贴窗口底边）。\n\n可以直接回复“都按推荐”，或逐条给出选择。",
+  "summary": "原型第 1 轮：新建首页原型（仅底部居中 14px 版权说明）及内容超过一屏的示意页，4 条待定规则已画出并提问。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/001-v1/prototype/index.html",
+    ".ai-delivery/features/001-v1/prototype/home.html",
+    ".ai-delivery/features/001-v1/prototype/long.html",
+    ".ai-delivery/features/001-v1/prototype/proto.css",
+    ".ai-delivery/features/001-v1/prototype/ROUNDS.md"
+  ],
+  "prototype": {
+    "entry": "prototype/index.html",
+    "round": 1,
+    "commitSha": null,
+    "newRules": [
+      {
+        "rule": "浏览器标签页标题（原型用“功能走查”）",
+        "drawn": true
+      },
+      {
+        "rule": "正文颜色与页面背景色（原型用白底、文字 #333，版权说明沿用正文颜色）",
+        "drawn": true
+      },
+      {
+        "rule": "字体（原型用系统默认中文字体）",
+        "drawn": true
+      },
+      {
+        "rule": "版权说明与窗口底边的留白（原型上下各 16px）",
+        "drawn": true
+      }
+    ]
+  }
+}

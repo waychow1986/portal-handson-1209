@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>原型说明：首页版权说明</title>
+<style>
+  body{margin:0;font:15px/1.6 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:#222;background:#f4f5f7}
+  .wrap{max-width:1040px;margin:0 auto;padding:24px}
+  h1{font-size:22px;margin:0 0 4px}
+  .sub{color:#666;margin:0 0 20px}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .card{background:#fff;border:1px solid #dde;border-radius:8px;padding:16px}
+  .card h2{font-size:16px;margin:0 0 8px}
+  .frame{width:100%;height:340px;border:1px solid #ccc;border-radius:4px;background:#fff}
+  a.btn{display:inline-block;margin-top:8px;padding:4px 12px;border:1px solid #3366cc;border-radius:4px;color:#3366cc;text-decoration:none}
+  table{border-collapse:collapse;width:100%;background:#fff}
+  th,td{border:1px solid #dde;padding:6px 10px;text-align:left;vertical-align:top}
+  th{background:#f0f2f6}
+  .tbd{background:#e0a800;color:#fff;border-radius:3px;padding:0 5px;font-size:13px}
+  section{margin-top:24px}
+  @media (max-width:760px){.cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>原型说明：首页底部版权说明（第 1 轮）</h1>
+  <p class="sub">本页只是原型的导航与说明，不是要上线的页面。要上线的只有“首页”这一个页面。</p>
+
+  <div class="cards">
+    <div class="card">
+      <h2>① 首页（实际样子，内容不满一屏）</h2>
+      <iframe class="frame" src="home.html" title="首页预览"></iframe>
+      <a class="btn" href="home.html">打开首页 →</a>
+      <p>页面上只有一行“© 2026 功能走查”，居中，14px，贴在窗口最底部。黄色框是原型标注，可收起，上线时不存在。</p>
+    </div>
+    <div class="card">
+      <h2>② 示意：内容超过一屏时</h2>
+      <iframe class="frame" src="long.html" title="内容超过一屏示意"></iframe>
+      <a class="btn" href="long.html">打开示意页 →</a>
+      <p>用灰色占位块把页面撑长，看版权说明是否在内容末尾、随页面滚动。本次首页实际没有这些内容，此页只用于检查行为。</p>
+    </div>
+  </div>
+
+  <section>
+    <h2 style="font-size:16px">对照意图</h2>
+    <table>
+      <tr><th>验收标准</th><th>原型里的样子</th></tr>
+      <tr><td>AC1 文字逐字一致</td><td>“© 2026 功能走查”（© 后、2026 后各一个空格）</td></tr>
+      <tr><td>AC2 位置</td><td>①不满一屏：贴窗口最底部；②超过一屏：在内容末尾，随页面滚动，不固定</td></tr>
+      <tr><td>AC3 居中</td><td>整行水平居中</td></tr>
+      <tr><td>AC4 字号</td><td>正文 16px，版权说明 14px</td></tr>
+      <tr><td>AC5 无其他内容</td><td>首页除这一行外不显示任何内容；只新增首页一个页面</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2 style="font-size:16px">原型里出现、意图没有写的规则</h2>
+    <table>
+      <tr><th>规则</th><th>原型里的做法（推荐）</th><th>状态</th></tr>
+      <tr><td>浏览器标签页标题</td><td>“功能走查”</td><td><span class="tbd">待定</span></td></tr>
+      <tr><td>正文颜色与页面背景色（版权说明沿用正文颜色）</td><td>白色背景，文字深灰 #333</td><td><span class="tbd">待定</span></td></tr>
+      <tr><td>字体</td><td>系统默认中文字体（苹方 / 微软雅黑等）</td><td><span class="tbd">待定</span></td></tr>
+      <tr><td>版权说明与窗口底边的留白</td><td>上下各 16px</td><td><span class="tbd">待定</span></td></tr>
+    </table>
+  </section>
+</div>
+</body>
+</html>
