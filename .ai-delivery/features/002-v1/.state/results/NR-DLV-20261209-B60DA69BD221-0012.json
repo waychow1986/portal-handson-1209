@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "stepId": "coding-plan.review",
+  "result": "done",
+  "summary": "编码计划与已接受意图、规格一致：AC1–AC11 和观感检查点 LF-001–LF-004 都有对应的实现和测试，范围没有超出，接口、数据模型、依赖与部署声明和规格及仓库中已写出的文件一致；有两条不阻断的观察项。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/002-v1/.state/results/NR-DLV-20261209-B60DA69BD221-0012.json"
+  ],
+  "review": {
+    "mode": "plan",
+    "conclusion": "编码计划符合规格，可以批准。逐条核对：AC1–AC7 以及由原型待定规则补充的 AC8–AC11，在“改哪些文件与顺序”里都有对应文件，在“怎么证明做对”里都有单元测试或浏览器用例；浏览器用例在桌面、手机、窄屏三种宽度下都跑一遍，覆盖 LF-001–LF-004。AC7 中“本次改动只涉及首页”这一部分，按规格的说明由实现报告列出改动文件清单来证明，单元测试另外检查页面目录只有首页一个文件，并检查欢迎语只出现在首页。范围：只新建首页和必需的服务、镜像、测试文件，不改 README，不加导航、外部资源、安全响应头或请求日志，和意图的“不做的事”及规格的范围外边界一致；原型里的备选布局和走查入口不部署。接口：只有根地址返回首页，其他路径和方法一律返回纯文本 404，符合 FR-001 和 FR-012；页面结构和样式取值与已批准原型逐项一致（正文和欢迎语都是 16px 并居中，欢迎语的颜色和字重沿用正文，页脚贴底）；没有数据模型，和规格一致。依赖与部署：仓库中已写出的部署声明（服务 web、端口 8080、健康检查路径为根地址、全量端到端命令、错误日志识别规则）、空的依赖声明，以及开发者命令文件，都和计划正文一致；镜像以非 root 用户运行，没有凭据，日志不记录请求内容，符合宪章的安全与隐私条款。本次没有外部集成，宪章中关于真实测试服务的要求不适用。下面两条观察项都不影响批准。",
+    "items": [],
+    "findings": [
+      {
+        "ownerStep": "coding-plan",
+        "title": "浏览器用例的加载方式依赖 CommonJS，计划没有写明",
+        "text": "在“开发者命令”一节，计划让浏览器测试脚本设置全局模块目录，以便使用镜像里预装的 Playwright。这种做法只对 CommonJS 的 require 生效。如果实现时浏览器用例改用 ES 模块的 import 写法，或者在包清单里加了 type: module，测试就会找不到 Playwright，在测试环境上跑 AC1–AC11 的功能测试时直接失败。建议在计划或实现报告里写明：浏览器用例用 require 加载 Playwright，包清单不声明 ES 模块类型。",
+        "blocking": false,
+        "severity": "observation",
+        "category": "environment",
+        "proof": "plan.md §6：scripts/run-browser-tests.sh 设置 NODE_PATH=\"$(npm root -g)\" 后执行 node --test tests/e2e/。Node 的 ES 模块解析不读取 NODE_PATH，只有 CommonJS 的 require 会读取。"
+      },
+      {
+        "ownerStep": "coding-plan",
+        "title": "实现顺序里，首页文件排在浏览器用例之前，和“用例先写、先失败”的说法对不上",
+        "text": "“改哪些文件与顺序”一节把首页页面排在第 5 步，浏览器用例排在第 6 步，同时又写了“用例先写，先失败”。照表格顺序做，浏览器用例写好时页面已经存在，就看不到用例先失败这一步，没法借此确认 AC4–AC6、AC9–AC11 的断言真的能抓住错误。建议把第 5 步和第 6 步对调，或者在实现报告里写明，已经用一个错误的页面确认过这些用例会失败。",
+        "blocking": false,
+        "severity": "observation",
+        "category": "test-evidence",
+        "proof": "plan.md §2 表格：顺序 5 为 public/index.html，顺序 6 为 tests/e2e/home.e2e.test.js，备注写“用例先写，先失败”。"
+      }
+    ]
+  }
+}
