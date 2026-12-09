@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "services": [
+    {
+      "name": "web",
+      "description": "首页静态站点（nginx 非 root 镜像，只提供 web/public/index.html）",
+      "build": {
+        "context": "web",
+        "file": "web/Dockerfile"
+      },
+      "port": 8080,
+      "healthPath": "/",
+      "exposed": true
+    }
+  ],
+  "operations": {
+    "errorLogRules": [
+      {
+        "name": "nginx-error-log",
+        "kind": "pattern",
+        "pattern": "^\\d{4}/\\d{2}/\\d{2} \\d{2}:\\d{2}:\\d{2} \\[(?:error|crit|alert|emerg)\\] \\d+#\\d+: (?<message>.*)$",
+        "severity": "high"
+      },
+      {
+        "name": "nginx-5xx-response",
+        "kind": "pattern",
+        "pattern": "\"(?<message>[A-Z]+ \\S+ HTTP/[0-9.]+)\" 5\\d{2} ",
+        "severity": "medium"
+      }
+    ]
+  }
+}

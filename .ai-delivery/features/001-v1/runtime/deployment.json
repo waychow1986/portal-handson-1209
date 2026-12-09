@@ -1,0 +1,17 @@
+{
+  "developerValidationCommands": {
+    "staticAnalysis": [
+      "node --check tests/support/static-server.cjs && node --check tests/support/home-checks.cjs && node --check tests/unit/home.test.cjs && node --check tests/e2e/home.e2e.test.cjs",
+      "python3 -m json.tool docs/deployment.json > /dev/null && python3 -m json.tool docs/dependencies.json > /dev/null"
+    ],
+    "build": [
+      "test -s web/public/index.html && test -s web/nginx/default.conf && test -s web/Dockerfile"
+    ],
+    "developerTests": [
+      "node --test 'tests/unit/*.test.cjs'"
+    ],
+    "functionalTests": [
+      "node --test 'tests/e2e/*.test.cjs'"
+    ]
+  }
+}
