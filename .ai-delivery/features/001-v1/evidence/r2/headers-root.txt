@@ -1,0 +1,9 @@
+HTTP/2 200 
+server: nginx/1.27.5
+date: Wed, 09 Dec 2026 13:43:48 GMT
+content-type: text/html; charset=utf-8
+content-length: 606
+last-modified: Wed, 09 Dec 2026 13:33:18 GMT
+etag: "6b19589e-25e"
+accept-ranges: bytes
+

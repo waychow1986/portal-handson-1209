@@ -1,0 +1,29 @@
+const { chromium } = require('playwright');
+const URL = process.env.AIDH_SERVICE_WEB_URL.replace(/\/$/, '') + '/';
+const EV = process.argv[2], PROTO = process.argv[3];
+(async () => {
+  const b = await chromium.launch();
+  const res = {};
+  for (const [tag, vp] of [['1440', { width: 1440, height: 900 }], ['390', { width: 390, height: 844 }]]) {
+    const ctx = await b.newContext({ viewport: vp });
+    const p = await ctx.newPage();
+    await p.goto('file://' + PROTO + '/home.html');
+    await p.evaluate(() => document.getElementById('note').remove()); // 去掉原型标注层（上线时不存在）
+    await p.screenshot({ path: `${EV}/prototype-home-${tag}-annotation-removed.png` });
+    const pr = await p.evaluate(() => { const f = document.querySelector('.copyright'); const r = f.getBoundingClientRect(); return { top: r.top, bottom: r.bottom, fs: getComputedStyle(f).fontSize, pad: getComputedStyle(f).paddingTop + '/' + getComputedStyle(f).paddingBottom }; });
+    await p.goto(URL);
+    const lr = await p.evaluate(() => { const f = document.querySelector('footer'); const r = f.getBoundingClientRect(); return { top: r.top, bottom: r.bottom, fs: getComputedStyle(f).fontSize, pad: getComputedStyle(f).paddingTop + '/' + getComputedStyle(f).paddingBottom }; });
+    res[tag] = { prototype: pr, live: lr };
+    await ctx.close();
+  }
+  // LF-003: 在测试浏览器内临时插入一行 16px 正文样例，与版权说明并排对比（不改服务端）
+  const ctx = await b.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 2 });
+  const p = await ctx.newPage(); await p.goto(URL);
+  await p.evaluate(() => { const d = document.createElement('div'); d.id = 'sample'; d.style.cssText = 'text-align:center;padding-top:780px'; d.textContent = '© 2026 功能走查（测试临时插入的正文基准字号样例，继承 body）'; document.body.prepend(d); });
+  res.lf003 = await p.evaluate(() => ({ sampleFs: getComputedStyle(document.getElementById('sample')).fontSize, sampleColor: getComputedStyle(document.getElementById('sample')).color, footerFs: getComputedStyle(document.querySelector('footer')).fontSize, footerColor: getComputedStyle(document.querySelector('footer')).color, sampleGlyphH: (()=>{const r=document.createRange();r.selectNodeContents(document.getElementById('sample'));return r.getBoundingClientRect().height})(), footerGlyphH: (()=>{const r=document.createRange();r.selectNodeContents(document.querySelector('footer'));return r.getBoundingClientRect().height})() }));
+  await p.screenshot({ path: `${EV}/lf003-16px-sample-vs-footer.png`, clip: { x: 420, y: 760, width: 600, height: 140 } });
+  await ctx.close();
+  await b.close();
+  require('fs').writeFileSync(`${EV}/prototype-compare.json`, JSON.stringify(res, null, 2));
+  console.log(JSON.stringify(res, null, 1));
+})();

@@ -1,0 +1,455 @@
+{
+  "desktop-1440": {
+    "title": "功能走查",
+    "lang": "zh-CN",
+    "innerW": 1440,
+    "innerH": 900,
+    "clientW": 1440,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "scrollY": 0,
+    "bodyInnerText": "© 2026 功能走查",
+    "bodyChildren": [
+      "FOOTER"
+    ],
+    "allElementsInBody": [
+      "FOOTER"
+    ],
+    "footerCount": 1,
+    "footerText": "© 2026 功能走查",
+    "footerCodepoints": [
+      "U+00A9",
+      "U+0020",
+      "U+0032",
+      "U+0030",
+      "U+0032",
+      "U+0036",
+      "U+0020",
+      "U+529F",
+      "U+80FD",
+      "U+8D70",
+      "U+67E5"
+    ],
+    "footerRect": {
+      "top": 850,
+      "bottom": 900,
+      "left": 0,
+      "right": 1440,
+      "height": 50,
+      "width": 1440
+    },
+    "textRect": {
+      "left": 665.6875,
+      "right": 774.296875,
+      "top": 866,
+      "bottom": 883
+    },
+    "textLeftGap": 665.6875,
+    "textRightGap": 665.703125,
+    "footerStyle": {
+      "fontSize": "14px",
+      "color": "rgb(51, 51, 51)",
+      "position": "static",
+      "paddingTop": "16px",
+      "paddingBottom": "16px",
+      "textAlign": "center",
+      "cursor": "auto",
+      "textDecorationLine": "none",
+      "fontFamily": "system-ui, -apple-system, \"PingFang SC\", \"Microsoft YaHei\", sans-serif"
+    },
+    "bodyStyle": {
+      "fontSize": "16px",
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "system-ui, -apple-system, \"PingFang SC\", \"Microsoft YaHei\", sans-serif"
+    },
+    "htmlBg": "rgba(0, 0, 0, 0)",
+    "links": 0,
+    "fontFaces": 0,
+    "stylesheetsExternal": [],
+    "status": 200,
+    "headers": {
+      "accept-ranges": "bytes",
+      "content-length": "606",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Wed, 09 Dec 2026 13:43:54 GMT",
+      "etag": "\"6b19589e-25e\"",
+      "last-modified": "Wed, 09 Dec 2026 13:33:18 GMT",
+      "server": "nginx/1.27.5"
+    },
+    "requests": [
+      {
+        "url": "https://cand-7644f857a7f8.eastus2.cloudapp.azure.com/",
+        "type": "document"
+      }
+    ],
+    "contentinfoCount": 1,
+    "linkRoleCount": 0,
+    "buttonRoleCount": 0,
+    "urlAfterClickFooter": "https://cand-7644f857a7f8.eastus2.cloudapp.azure.com/",
+    "urlBefore": "https://cand-7644f857a7f8.eastus2.cloudapp.azure.com/"
+  },
+  "mobile-390": {
+    "title": "功能走查",
+    "lang": "zh-CN",
+    "innerW": 390,
+    "innerH": 844,
+    "clientW": 390,
+    "scrollW": 390,
+    "scrollH": 844,
+    "scrollY": 0,
+    "bodyInnerText": "© 2026 功能走查",
+    "bodyChildren": [
+      "FOOTER"
+    ],
+    "allElementsInBody": [
+      "FOOTER"
+    ],
+    "footerCount": 1,
+    "footerText": "© 2026 功能走查",
+    "footerCodepoints": [
+      "U+00A9",
+      "U+0020",
+      "U+0032",
+      "U+0030",
+      "U+0032",
+      "U+0036",
+      "U+0020",
+      "U+529F",
+      "U+80FD",
+      "U+8D70",
+      "U+67E5"
+    ],
+    "footerRect": {
+      "top": 794,
+      "bottom": 844,
+      "left": 0,
+      "right": 390,
+      "height": 50,
+      "width": 390
+    },
+    "textRect": {
+      "left": 140.6875,
+      "right": 249.296875,
+      "top": 810,
+      "bottom": 827
+    },
+    "textLeftGap": 140.6875,
+    "textRightGap": 140.703125,
+    "footerStyle": {
+      "fontSize": "14px",
+      "color": "rgb(51, 51, 51)",
+      "position": "static",
+      "paddingTop": "16px",
+      "paddingBottom": "16px",
+      "textAlign": "center",
+      "cursor": "auto",
+      "textDecorationLine": "none",
+      "fontFamily": "system-ui, -apple-system, \"PingFang SC\", \"Microsoft YaHei\", sans-serif"
+    },
+    "bodyStyle": {
+      "fontSize": "16px",
+      "color": "rgb(51, 51, 51)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "fontFamily": "system-ui, -apple-system, \"PingFang SC\", \"Microsoft YaHei\", sans-serif"
+    },
+    "htmlBg": "rgba(0, 0, 0, 0)",
+    "links": 0,
+    "fontFaces": 0,
+    "stylesheetsExternal": [],
+    "status": 200,
+    "headers": {
+      "accept-ranges": "bytes",
+      "content-length": "606",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Wed, 09 Dec 2026 13:43:55 GMT",
+      "etag": "\"6b19589e-25e\"",
+      "last-modified": "Wed, 09 Dec 2026 13:33:18 GMT",
+      "server": "nginx/1.27.5"
+    },
+    "requests": [
+      {
+        "url": "https://cand-7644f857a7f8.eastus2.cloudapp.azure.com/",
+        "type": "document"
+      }
+    ],
+    "contentinfoCount": 1,
+    "linkRoleCount": 0,
+    "buttonRoleCount": 0,
+    "urlAfterClickFooter": "https://cand-7644f857a7f8.eastus2.cloudapp.azure.com/",
+    "urlBefore": "https://cand-7644f857a7f8.eastus2.cloudapp.azure.com/"
+  },
+  "resize": [
+    {
+      "vp": {
+        "width": 1440,
+        "height": 900
+      },
+      "footerBottom": 900,
+      "innerH": 900,
+      "scrollH": 900,
+      "textLeftGap": 665.6875,
+      "textRightGap": 665.703125,
+      "scrollW": 1440,
+      "clientW": 1440
+    },
+    {
+      "vp": {
+        "width": 1440,
+        "height": 500
+      },
+      "footerBottom": 500,
+      "innerH": 500,
+      "scrollH": 500,
+      "textLeftGap": 665.6875,
+      "textRightGap": 665.703125,
+      "scrollW": 1440,
+      "clientW": 1440
+    },
+    {
+      "vp": {
+        "width": 1440,
+        "height": 1300
+      },
+      "footerBottom": 1300,
+      "innerH": 1300,
+      "scrollH": 1300,
+      "textLeftGap": 665.6875,
+      "textRightGap": 665.703125,
+      "scrollW": 1440,
+      "clientW": 1440
+    },
+    {
+      "vp": {
+        "width": 800,
+        "height": 900
+      },
+      "footerBottom": 900,
+      "innerH": 900,
+      "scrollH": 900,
+      "textLeftGap": 345.6875,
+      "textRightGap": 345.703125,
+      "scrollW": 800,
+      "clientW": 800
+    },
+    {
+      "vp": {
+        "width": 390,
+        "height": 844
+      },
+      "footerBottom": 844,
+      "innerH": 844,
+      "scrollH": 844,
+      "textLeftGap": 140.6875,
+      "textRightGap": 140.703125,
+      "scrollW": 390,
+      "clientW": 390
+    },
+    {
+      "vp": {
+        "width": 1920,
+        "height": 1080
+      },
+      "footerBottom": 1080,
+      "innerH": 1080,
+      "scrollH": 1080,
+      "textLeftGap": 905.6875,
+      "textRightGap": 905.703125,
+      "scrollW": 1920,
+      "clientW": 1920
+    }
+  ],
+  "tinyHeight": {
+    "atTop": {
+      "footerRect": {
+        "top": 0,
+        "bottom": 50,
+        "left": 0,
+        "right": 390,
+        "height": 50,
+        "width": 390
+      },
+      "scrollH": 50,
+      "innerH": 40,
+      "position": "static"
+    },
+    "atEnd": {
+      "footerRect": {
+        "top": -10,
+        "bottom": 40,
+        "left": 0,
+        "right": 390,
+        "height": 50,
+        "width": 390
+      },
+      "scrollY": 10
+    }
+  },
+  "long-desktop-1440": {
+    "top": {
+      "scrollY": 0,
+      "footerTop": 3032,
+      "innerH": 900,
+      "fillerBottom": 3016,
+      "position": "static",
+      "scrollW": 1440,
+      "clientW": 1440
+    },
+    "middle": {
+      "scrollY": 1500,
+      "footerTop": 1532
+    },
+    "end": {
+      "scrollY": 2182,
+      "footerTop": 850,
+      "footerBottom": 900,
+      "innerH": 900,
+      "fillerBottom": 834,
+      "textLeftGap": 665.6875,
+      "textRightGap": 665.703125
+    }
+  },
+  "long-mobile-390": {
+    "top": {
+      "scrollY": 0,
+      "footerTop": 3032,
+      "innerH": 844,
+      "fillerBottom": 3016,
+      "position": "static",
+      "scrollW": 390,
+      "clientW": 390
+    },
+    "middle": {
+      "scrollY": 1500,
+      "footerTop": 1532
+    },
+    "end": {
+      "scrollY": 2238,
+      "footerTop": 794,
+      "footerBottom": 844,
+      "innerH": 844,
+      "fillerBottom": 778,
+      "textLeftGap": 140.6875,
+      "textRightGap": 140.703125
+    }
+  },
+  "enUS": {
+    "footerText": "© 2026 功能走查",
+    "bodyInnerText": "© 2026 功能走查",
+    "title": "功能走查"
+  },
+  "clock2031": {
+    "now": "2031-06-01T00:00:00.559Z",
+    "footerText": "© 2026 功能走查"
+  },
+  "paths": [
+    {
+      "path": "/index.html",
+      "status": 200,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>功能走查</title>\n<style>\n  html, body { margin: 0; }\n  body {\n"
+    },
+    {
+      "path": "/about",
+      "status": 404,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome frien"
+    },
+    {
+      "path": "/about.html",
+      "status": 404,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome frien"
+    },
+    {
+      "path": "/home.html",
+      "status": 404,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome frien"
+    },
+    {
+      "path": "/long.html",
+      "status": 404,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome frien"
+    },
+    {
+      "path": "/proto.css",
+      "status": 404,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome frien"
+    },
+    {
+      "path": "/login",
+      "status": 404,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome frien"
+    },
+    {
+      "path": "/admin",
+      "status": 404,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome frien"
+    },
+    {
+      "path": "/page2.html",
+      "status": 404,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome frien"
+    },
+    {
+      "path": "/footer.html",
+      "status": 404,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome frien"
+    },
+    {
+      "path": "/404.html",
+      "status": 404,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome frien"
+    },
+    {
+      "path": "/favicon.ico",
+      "status": 404,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome frien"
+    },
+    {
+      "path": "/robots.txt",
+      "status": 404,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome frien"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 404,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome frien"
+    },
+    {
+      "path": "/README.md",
+      "status": 404,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome frien"
+    },
+    {
+      "path": "/.git/HEAD",
+      "status": 404,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome frien"
+    },
+    {
+      "path": "/prototype/home.html",
+      "status": 404,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome frien"
+    },
+    {
+      "path": "/nonexistent-xyz",
+      "status": 404,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.27.5</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome frien"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+const { chromium } = require('playwright');
+const fs = require('fs');
+const URL = process.env.AIDH_SERVICE_WEB_URL.replace(/\/$/, '') + '/';
+const EV = process.argv[2];
+const out = {};
+const shot = (p, n, o = {}) => p.screenshot({ path: `${EV}/${n}`, ...o });
+
+async function measure(page) {
+  return page.evaluate(() => {
+    const f = document.querySelector('footer');
+    const r = f ? f.getBoundingClientRect() : null;
+    const range = document.createRange(); if (f) range.selectNodeContents(f);
+    const tr = f ? range.getBoundingClientRect() : null;
+    const cs = f ? getComputedStyle(f) : {};
+    const bs = getComputedStyle(document.body);
+    const els = [...document.body.querySelectorAll('*')].map(e => e.tagName);
+    return {
+      title: document.title, lang: document.documentElement.lang,
+      innerW: innerWidth, innerH: innerHeight, clientW: document.documentElement.clientWidth,
+      scrollW: document.documentElement.scrollWidth, scrollH: document.documentElement.scrollHeight, scrollY,
+      bodyInnerText: document.body.innerText,
+      bodyChildren: [...document.body.children].map(e => e.tagName),
+      allElementsInBody: els,
+      footerCount: document.querySelectorAll('footer').length,
+      footerText: f && f.textContent.trim(),
+      footerCodepoints: f && [...f.textContent.trim()].map(c => 'U+' + c.codePointAt(0).toString(16).toUpperCase().padStart(4, '0')),
+      footerRect: r && { top: r.top, bottom: r.bottom, left: r.left, right: r.right, height: r.height, width: r.width },
+      textRect: tr && { left: tr.left, right: tr.right, top: tr.top, bottom: tr.bottom },
+      textLeftGap: tr && tr.left, textRightGap: tr && (document.documentElement.clientWidth - tr.right),
+      footerStyle: f && { fontSize: cs.fontSize, color: cs.color, position: cs.position, paddingTop: cs.paddingTop, paddingBottom: cs.paddingBottom, textAlign: cs.textAlign, cursor: cs.cursor, textDecorationLine: cs.textDecorationLine, fontFamily: cs.fontFamily },
+      bodyStyle: { fontSize: bs.fontSize, color: bs.color, backgroundColor: bs.backgroundColor, fontFamily: bs.fontFamily },
+      htmlBg: getComputedStyle(document.documentElement).backgroundColor,
+      links: document.querySelectorAll('a').length,
+      fontFaces: document.fonts.size,
+      stylesheetsExternal: [...document.styleSheets].filter(s => s.href).map(s => s.href),
+    };
+  });
+}
+
+(async () => {
+  const browser = await chromium.launch();
+  // ---- desktop 1440
+  for (const [tag, vp, mobile] of [['desktop-1440', { width: 1440, height: 900 }, false], ['mobile-390', { width: 390, height: 844 }, true]]) {
+    const ctx = await browser.newContext({ viewport: vp, isMobile: mobile, hasTouch: mobile, deviceScaleFactor: mobile ? 2 : 1, locale: 'zh-CN' });
+    const page = await ctx.newPage();
+    const reqs = [];
+    page.on('request', r => reqs.push({ url: r.url(), type: r.resourceType() }));
+    const resp = await page.goto(URL, { waitUntil: 'networkidle' });
+    await shot(page, `${tag}-home.png`);
+    const m = await measure(page);
+    m.status = resp.status(); m.headers = resp.headers(); m.requests = reqs;
+    // a11y role
+    m.contentinfoCount = await page.getByRole('contentinfo').count();
+    m.linkRoleCount = await page.getByRole('link').count();
+    m.buttonRoleCount = await page.getByRole('button').count();
+    // footer close-up
+    const fb = m.footerRect;
+    await shot(page, `${tag}-footer-closeup.png`, { clip: { x: 0, y: Math.max(0, fb.top - 40), width: vp.width, height: vp.height - Math.max(0, fb.top - 40) } });
+    // click footer: no navigation
+    const before = page.url();
+    await page.getByRole('contentinfo').click();
+    await page.waitForTimeout(500);
+    m.urlAfterClickFooter = page.url(); m.urlBefore = before;
+    // select text copy
+    out[tag] = m;
+    await ctx.close();
+  }
+  // ---- resize height/width without reload
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+    const page = await ctx.newPage();
+    await page.goto(URL, { waitUntil: 'networkidle' });
+    const seq = [];
+    for (const vp of [{ width: 1440, height: 900 }, { width: 1440, height: 500 }, { width: 1440, height: 1300 }, { width: 800, height: 900 }, { width: 390, height: 844 }, { width: 1920, height: 1080 }]) {
+      await page.setViewportSize(vp); await page.waitForTimeout(200);
+      const m = await measure(page);
+      seq.push({ vp, footerBottom: m.footerRect.bottom, innerH: m.innerH, scrollH: m.scrollH, textLeftGap: m.textLeftGap, textRightGap: m.textRightGap, scrollW: m.scrollW, clientW: m.clientW });
+      await shot(page, `resize-${vp.width}x${vp.height}.png`);
+    }
+    out.resize = seq;
+    // ---- tiny height: content exceeds one screen (spec edge path)
+    await page.setViewportSize({ width: 390, height: 40 }); await page.waitForTimeout(200);
+    const t0 = await measure(page);
+    await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight)); await page.waitForTimeout(200);
+    const t1 = await measure(page);
+    out.tinyHeight = { atTop: { footerRect: t0.footerRect, scrollH: t0.scrollH, innerH: t0.innerH, position: t0.footerStyle.position }, atEnd: { footerRect: t1.footerRect, scrollY: t1.scrollY } };
+    await ctx.close();
+  }
+  // ---- long content simulation (as plan 5: insert 3000px block at start of body, test-browser only)
+  for (const [tag, vp] of [['desktop-1440', { width: 1440, height: 900 }], ['mobile-390', { width: 390, height: 844 }]]) {
+    const ctx = await browser.newContext({ viewport: vp });
+    const page = await ctx.newPage();
+    await page.goto(URL, { waitUntil: 'networkidle' });
+    await page.evaluate(() => { const d = document.createElement('div'); d.id = 'filler'; d.style.cssText = 'height:3000px;margin:16px;border:2px dashed #ccc;background:repeating-linear-gradient(#fafafa 0 80px,#f0f0f0 80px 160px);box-sizing:border-box;color:#999;text-align:center;padding-top:40px'; d.textContent = '测试临时占位块（仅本测试浏览器内插入，模拟内容超过一屏）'; document.body.prepend(d); });
+    await page.waitForTimeout(200);
+    const a = await measure(page);
+    const fillerBottom0 = await page.evaluate(() => document.getElementById('filler').getBoundingClientRect().bottom);
+    await shot(page, `long-${tag}-top.png`);
+    await page.evaluate(() => window.scrollTo(0, 1500)); await page.waitForTimeout(200);
+    const mid = await measure(page);
+    await shot(page, `long-${tag}-middle.png`);
+    await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight)); await page.waitForTimeout(200);
+    const end = await measure(page);
+    const fillerBottomEnd = await page.evaluate(() => document.getElementById('filler').getBoundingClientRect().bottom);
+    await shot(page, `long-${tag}-end.png`);
+    out[`long-${tag}`] = {
+      top: { scrollY: a.scrollY, footerTop: a.footerRect.top, innerH: a.innerH, fillerBottom: fillerBottom0, position: a.footerStyle.position, scrollW: a.scrollW, clientW: a.clientW },
+      middle: { scrollY: mid.scrollY, footerTop: mid.footerRect.top },
+      end: { scrollY: end.scrollY, footerTop: end.footerRect.top, footerBottom: end.footerRect.bottom, innerH: end.innerH, fillerBottom: fillerBottomEnd, textLeftGap: end.textLeftGap, textRightGap: end.textRightGap },
+    };
+    await ctx.close();
+  }
+  // ---- Accept-Language en-US
+  {
+    const ctx = await browser.newContext({ locale: 'en-US', extraHTTPHeaders: { 'Accept-Language': 'en-US,en;q=0.9' } });
+    const page = await ctx.newPage(); await page.goto(URL, { waitUntil: 'networkidle' });
+    out.enUS = { footerText: await page.locator('footer').textContent(), bodyInnerText: await page.evaluate(() => document.body.innerText), title: await page.title() };
+    await shot(page, 'en-US-home.png');
+    await ctx.close();
+  }
+  // ---- clock forwarded to 2031: year fixed
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+    const page = await ctx.newPage();
+    await page.clock.install({ time: new Date('2031-06-01T00:00:00Z') });
+    await page.goto(URL, { waitUntil: 'networkidle' });
+    out.clock2031 = { now: await page.evaluate(() => new Date().toISOString()), footerText: await page.locator('footer').textContent() };
+    await shot(page, 'clock-2031-home.png');
+    await ctx.close();
+  }
+  // ---- other paths: no other pages
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+    const page = await ctx.newPage();
+    const paths = ['index.html', 'about', 'about.html', 'home.html', 'long.html', 'proto.css', 'login', 'admin', 'page2.html', 'footer.html', '404.html', 'favicon.ico', 'robots.txt', 'sitemap.xml', 'README.md', '.git/HEAD', 'prototype/home.html', 'nonexistent-xyz'];
+    out.paths = [];
+    for (const p of paths) {
+      const r = await page.goto(URL + p, { waitUntil: 'load' }).catch(e => null);
+      const body = r ? (await r.text()).slice(0, 200) : null;
+      out.paths.push({ path: '/' + p, status: r && r.status(), ctype: r && r.headers()['content-type'], bodyHead: body });
+      if (p === 'about') await shot(page, 'path-about-404.png');
+    }
+    await ctx.close();
+  }
+  await browser.close();
+  fs.writeFileSync(`${EV}/measurements.json`, JSON.stringify(out, null, 2));
+  console.log(JSON.stringify(out, null, 1));
+})().catch(e => { console.error(e); process.exit(1); });
