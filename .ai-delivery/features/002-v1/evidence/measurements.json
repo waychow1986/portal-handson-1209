@@ -1,0 +1,616 @@
+{
+  "desktop-1440": {
+    "status": 200,
+    "headers": {
+      "content-length": "1040",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Wed, 09 Dec 2026 16:53:12 GMT"
+    },
+    "m": {
+      "title": "核验编号走查",
+      "innerText": "这是核验编号走查项目的首页。\n\n欢迎体验功能走查\n\n© 2026 核验编号走查",
+      "textEls": [
+        {
+          "text": "这是核验编号走查项目的首页。",
+          "tag": "P",
+          "fontSize": "16px",
+          "color": "rgb(31, 35, 41)",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+          "textAlign": "center",
+          "lineRects": [
+            {
+              "l": 608,
+              "r": 832,
+              "t": 52,
+              "b": 69
+            }
+          ]
+        },
+        {
+          "text": "欢迎体验功能走查",
+          "tag": "P",
+          "fontSize": "16px",
+          "color": "rgb(31, 35, 41)",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+          "textAlign": "center",
+          "lineRects": [
+            {
+              "l": 656,
+              "r": 784,
+              "t": 829.609375,
+              "b": 846.609375
+            }
+          ]
+        },
+        {
+          "text": "© 2026 核验编号走查",
+          "tag": "P",
+          "fontSize": "13px",
+          "color": "rgb(143, 149, 158)",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+          "textAlign": "center",
+          "lineRects": [
+            {
+              "l": 658.125,
+              "r": 781.859375,
+              "t": 857.203125,
+              "b": 872.203125
+            }
+          ]
+        }
+      ],
+      "counts": {
+        "a": 0,
+        "img": 0,
+        "nav": 0,
+        "button": 0,
+        "svg": 0,
+        "video": 0,
+        "iframe": 0,
+        "input": 0,
+        "picture": 0,
+        "canvas": 0,
+        "roleNav": 0
+      },
+      "bgImages": 0,
+      "pseudoContent": [],
+      "viewport": {
+        "w": 1440,
+        "h": 900
+      },
+      "scroll": {
+        "sw": 1440,
+        "sh": 900,
+        "cw": 1440,
+        "ch": 900
+      }
+    },
+    "consoleMsgs": [],
+    "requests": [
+      "GET https://cand-b60da69bd221.eastus2.cloudapp.azure.com/"
+    ]
+  },
+  "proto-desktop-1440": {
+    "title": "核验编号走查",
+    "innerText": "这是核验编号走查项目的首页。\n\n欢迎体验功能走查\n\n© 2026 核验编号走查",
+    "textEls": [
+      {
+        "text": "这是核验编号走查项目的首页。",
+        "tag": "P",
+        "fontSize": "16px",
+        "color": "rgb(31, 35, 41)",
+        "fontWeight": "400",
+        "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+        "textAlign": "center",
+        "lineRects": [
+          {
+            "l": 608,
+            "r": 832,
+            "t": 52,
+            "b": 69
+          }
+        ]
+      },
+      {
+        "text": "欢迎体验功能走查",
+        "tag": "P",
+        "fontSize": "16px",
+        "color": "rgb(31, 35, 41)",
+        "fontWeight": "400",
+        "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+        "textAlign": "center",
+        "lineRects": [
+          {
+            "l": 656,
+            "r": 784,
+            "t": 829.609375,
+            "b": 846.609375
+          }
+        ]
+      },
+      {
+        "text": "© 2026 核验编号走查",
+        "tag": "P",
+        "fontSize": "13px",
+        "color": "rgb(143, 149, 158)",
+        "fontWeight": "400",
+        "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+        "textAlign": "center",
+        "lineRects": [
+          {
+            "l": 658.125,
+            "r": 781.859375,
+            "t": 857.203125,
+            "b": 872.203125
+          }
+        ]
+      }
+    ],
+    "counts": {
+      "a": 0,
+      "img": 0,
+      "nav": 0,
+      "button": 0,
+      "svg": 0,
+      "video": 0,
+      "iframe": 0,
+      "input": 0,
+      "picture": 0,
+      "canvas": 0,
+      "roleNav": 0
+    },
+    "bgImages": 0,
+    "pseudoContent": [],
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "scroll": {
+      "sw": 1440,
+      "sh": 900,
+      "cw": 1440,
+      "ch": 900
+    }
+  },
+  "mobile-390": {
+    "status": 200,
+    "headers": {
+      "content-length": "1040",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Wed, 09 Dec 2026 16:53:13 GMT"
+    },
+    "m": {
+      "title": "核验编号走查",
+      "innerText": "这是核验编号走查项目的首页。\n\n欢迎体验功能走查\n\n© 2026 核验编号走查",
+      "textEls": [
+        {
+          "text": "这是核验编号走查项目的首页。",
+          "tag": "P",
+          "fontSize": "16px",
+          "color": "rgb(31, 35, 41)",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+          "textAlign": "center",
+          "lineRects": [
+            {
+              "l": 83,
+              "r": 307,
+              "t": 52,
+              "b": 69
+            }
+          ]
+        },
+        {
+          "text": "欢迎体验功能走查",
+          "tag": "P",
+          "fontSize": "16px",
+          "color": "rgb(31, 35, 41)",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+          "textAlign": "center",
+          "lineRects": [
+            {
+              "l": 131,
+              "r": 259,
+              "t": 773.609375,
+              "b": 790.609375
+            }
+          ]
+        },
+        {
+          "text": "© 2026 核验编号走查",
+          "tag": "P",
+          "fontSize": "13px",
+          "color": "rgb(143, 149, 158)",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+          "textAlign": "center",
+          "lineRects": [
+            {
+              "l": 133.125,
+              "r": 256.859375,
+              "t": 801.203125,
+              "b": 816.203125
+            }
+          ]
+        }
+      ],
+      "counts": {
+        "a": 0,
+        "img": 0,
+        "nav": 0,
+        "button": 0,
+        "svg": 0,
+        "video": 0,
+        "iframe": 0,
+        "input": 0,
+        "picture": 0,
+        "canvas": 0,
+        "roleNav": 0
+      },
+      "bgImages": 0,
+      "pseudoContent": [],
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "scroll": {
+        "sw": 390,
+        "sh": 844,
+        "cw": 390,
+        "ch": 844
+      }
+    },
+    "consoleMsgs": [],
+    "requests": [
+      "GET https://cand-b60da69bd221.eastus2.cloudapp.azure.com/"
+    ]
+  },
+  "proto-mobile-390": {
+    "title": "核验编号走查",
+    "innerText": "这是核验编号走查项目的首页。\n\n欢迎体验功能走查\n\n© 2026 核验编号走查",
+    "textEls": [
+      {
+        "text": "这是核验编号走查项目的首页。",
+        "tag": "P",
+        "fontSize": "16px",
+        "color": "rgb(31, 35, 41)",
+        "fontWeight": "400",
+        "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+        "textAlign": "center",
+        "lineRects": [
+          {
+            "l": 83,
+            "r": 307,
+            "t": 52,
+            "b": 69
+          }
+        ]
+      },
+      {
+        "text": "欢迎体验功能走查",
+        "tag": "P",
+        "fontSize": "16px",
+        "color": "rgb(31, 35, 41)",
+        "fontWeight": "400",
+        "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+        "textAlign": "center",
+        "lineRects": [
+          {
+            "l": 131,
+            "r": 259,
+            "t": 773.609375,
+            "b": 790.609375
+          }
+        ]
+      },
+      {
+        "text": "© 2026 核验编号走查",
+        "tag": "P",
+        "fontSize": "13px",
+        "color": "rgb(143, 149, 158)",
+        "fontWeight": "400",
+        "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+        "textAlign": "center",
+        "lineRects": [
+          {
+            "l": 133.125,
+            "r": 256.859375,
+            "t": 801.203125,
+            "b": 816.203125
+          }
+        ]
+      }
+    ],
+    "counts": {
+      "a": 0,
+      "img": 0,
+      "nav": 0,
+      "button": 0,
+      "svg": 0,
+      "video": 0,
+      "iframe": 0,
+      "input": 0,
+      "picture": 0,
+      "canvas": 0,
+      "roleNav": 0
+    },
+    "bgImages": 0,
+    "pseudoContent": [],
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "scroll": {
+      "sw": 390,
+      "sh": 844,
+      "cw": 390,
+      "ch": 844
+    }
+  },
+  "mobile-320": {
+    "status": 200,
+    "headers": {
+      "content-length": "1040",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Wed, 09 Dec 2026 16:53:13 GMT"
+    },
+    "m": {
+      "title": "核验编号走查",
+      "innerText": "这是核验编号走查项目的首页。\n\n欢迎体验功能走查\n\n© 2026 核验编号走查",
+      "textEls": [
+        {
+          "text": "这是核验编号走查项目的首页。",
+          "tag": "P",
+          "fontSize": "16px",
+          "color": "rgb(31, 35, 41)",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+          "textAlign": "center",
+          "lineRects": [
+            {
+              "l": 48,
+              "r": 272,
+              "t": 52,
+              "b": 69
+            }
+          ]
+        },
+        {
+          "text": "欢迎体验功能走查",
+          "tag": "P",
+          "fontSize": "16px",
+          "color": "rgb(31, 35, 41)",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+          "textAlign": "center",
+          "lineRects": [
+            {
+              "l": 96,
+              "r": 224,
+              "t": 497.609375,
+              "b": 514.609375
+            }
+          ]
+        },
+        {
+          "text": "© 2026 核验编号走查",
+          "tag": "P",
+          "fontSize": "13px",
+          "color": "rgb(143, 149, 158)",
+          "fontWeight": "400",
+          "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+          "textAlign": "center",
+          "lineRects": [
+            {
+              "l": 98.125,
+              "r": 221.859375,
+              "t": 525.203125,
+              "b": 540.203125
+            }
+          ]
+        }
+      ],
+      "counts": {
+        "a": 0,
+        "img": 0,
+        "nav": 0,
+        "button": 0,
+        "svg": 0,
+        "video": 0,
+        "iframe": 0,
+        "input": 0,
+        "picture": 0,
+        "canvas": 0,
+        "roleNav": 0
+      },
+      "bgImages": 0,
+      "pseudoContent": [],
+      "viewport": {
+        "w": 320,
+        "h": 568
+      },
+      "scroll": {
+        "sw": 320,
+        "sh": 568,
+        "cw": 320,
+        "ch": 568
+      }
+    },
+    "consoleMsgs": [],
+    "requests": [
+      "GET https://cand-b60da69bd221.eastus2.cloudapp.azure.com/"
+    ]
+  },
+  "proto-mobile-320": {
+    "title": "核验编号走查",
+    "innerText": "这是核验编号走查项目的首页。\n\n欢迎体验功能走查\n\n© 2026 核验编号走查",
+    "textEls": [
+      {
+        "text": "这是核验编号走查项目的首页。",
+        "tag": "P",
+        "fontSize": "16px",
+        "color": "rgb(31, 35, 41)",
+        "fontWeight": "400",
+        "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+        "textAlign": "center",
+        "lineRects": [
+          {
+            "l": 48,
+            "r": 272,
+            "t": 52,
+            "b": 69
+          }
+        ]
+      },
+      {
+        "text": "欢迎体验功能走查",
+        "tag": "P",
+        "fontSize": "16px",
+        "color": "rgb(31, 35, 41)",
+        "fontWeight": "400",
+        "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+        "textAlign": "center",
+        "lineRects": [
+          {
+            "l": 96,
+            "r": 224,
+            "t": 497.609375,
+            "b": 514.609375
+          }
+        ]
+      },
+      {
+        "text": "© 2026 核验编号走查",
+        "tag": "P",
+        "fontSize": "13px",
+        "color": "rgb(143, 149, 158)",
+        "fontWeight": "400",
+        "fontFamily": "-apple-system, \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+        "textAlign": "center",
+        "lineRects": [
+          {
+            "l": 98.125,
+            "r": 221.859375,
+            "t": 525.203125,
+            "b": 540.203125
+          }
+        ]
+      }
+    ],
+    "counts": {
+      "a": 0,
+      "img": 0,
+      "nav": 0,
+      "button": 0,
+      "svg": 0,
+      "video": 0,
+      "iframe": 0,
+      "input": 0,
+      "picture": 0,
+      "canvas": 0,
+      "roleNav": 0
+    },
+    "bgImages": 0,
+    "pseudoContent": [],
+    "viewport": {
+      "w": 320,
+      "h": 568
+    },
+    "scroll": {
+      "sw": 320,
+      "sh": 568,
+      "cw": 320,
+      "ch": 568
+    }
+  },
+  "paths": {
+    "/?from=test": {
+      "status": 200,
+      "ctype": "text/html; charset=utf-8",
+      "bodyHead": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, ini",
+      "hasWelcome": true
+    },
+    "/index.html": {
+      "status": 404,
+      "ctype": "text/plain; charset=utf-8",
+      "bodyHead": "Not Found",
+      "hasWelcome": false
+    },
+    "/about": {
+      "status": 404,
+      "ctype": "text/plain; charset=utf-8",
+      "bodyHead": "Not Found",
+      "hasWelcome": false
+    },
+    "/home": {
+      "status": 404,
+      "ctype": "text/plain; charset=utf-8",
+      "bodyHead": "Not Found",
+      "hasWelcome": false
+    },
+    "/welcome": {
+      "status": 404,
+      "ctype": "text/plain; charset=utf-8",
+      "bodyHead": "Not Found",
+      "hasWelcome": false
+    },
+    "/admin": {
+      "status": 404,
+      "ctype": "text/plain; charset=utf-8",
+      "bodyHead": "Not Found",
+      "hasWelcome": false
+    },
+    "/login": {
+      "status": 404,
+      "ctype": "text/plain; charset=utf-8",
+      "bodyHead": "Not Found",
+      "hasWelcome": false
+    },
+    "/public/index.html": {
+      "status": 404,
+      "ctype": "text/plain; charset=utf-8",
+      "bodyHead": "Not Found",
+      "hasWelcome": false
+    },
+    "/robots.txt": {
+      "status": 404,
+      "ctype": "text/plain; charset=utf-8",
+      "bodyHead": "Not Found",
+      "hasWelcome": false
+    },
+    "/favicon.ico": {
+      "status": 404,
+      "ctype": "text/plain; charset=utf-8",
+      "bodyHead": "Not Found",
+      "hasWelcome": false
+    },
+    "/.env": {
+      "status": 404,
+      "ctype": "text/plain; charset=utf-8",
+      "bodyHead": "Not Found",
+      "hasWelcome": false
+    },
+    "/package.json": {
+      "status": 404,
+      "ctype": "text/plain; charset=utf-8",
+      "bodyHead": "Not Found",
+      "hasWelcome": false
+    },
+    "/src/server.js": {
+      "status": 404,
+      "ctype": "text/plain; charset=utf-8",
+      "bodyHead": "Not Found",
+      "hasWelcome": false
+    },
+    "/%2e%2e/package.json": {
+      "status": 404,
+      "ctype": "text/plain; charset=utf-8",
+      "bodyHead": "Not Found",
+      "hasWelcome": false
+    }
+  }
+}
