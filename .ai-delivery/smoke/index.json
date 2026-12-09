@@ -1,0 +1,12 @@
+{
+  "schemaVersion" : 2,
+  "cases" : [ {
+    "id" : "SMK-001",
+    "title" : "首页欢迎语、版权说明、布局与只有首页（端到端）",
+    "command" : "npm run test:e2e",
+    "source" : {
+      "deliveryId" : "DLV-20261209-B60DA69BD221"
+    },
+    "lastSeconds" : null
+  } ]
+}
