@@ -1,0 +1,12 @@
+{
+  "schemaVersion" : 2,
+  "cases" : [ {
+    "id" : "SMK-001",
+    "title" : "首页底部版权说明端到端检查（E1 + C1–C10）",
+    "command" : "node --test 'tests/e2e/*.test.cjs'",
+    "source" : {
+      "deliveryId" : "DLV-20261209-7644F857A7F8"
+    },
+    "lastSeconds" : null
+  } ]
+}
