@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "services": [
+    {
+      "name": "web",
+      "description": "首页：静态页面，由 Node 标准库 HTTP 服务在 / 提供",
+      "build": { "context": ".", "file": "Dockerfile" },
+      "port": 8080,
+      "healthPath": "/",
+      "exposed": true
+    }
+  ],
+  "fullEndToEndCommands": ["npm run test:e2e"],
+  "testIdentities": [],
+  "operations": {
+    "errorLogRules": [
+      {
+        "name": "server-error",
+        "kind": "structured",
+        "field": "level",
+        "values": ["error"],
+        "messageField": "msg",
+        "severity": "high"
+      }
+    ]
+  }
+}

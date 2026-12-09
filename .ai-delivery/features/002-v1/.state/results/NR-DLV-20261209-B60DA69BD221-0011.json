@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "stepId": "coding-plan",
+  "result": "done",
+  "summary": "写出编码计划：用无依赖的 Node 标准库服务 web 在 / 提供按已批准原型落地的首页（其他路径 404），以单元测试与 Playwright 浏览器用例覆盖 AC1–AC11、LF-001–LF-004，并写出部署声明、空依赖声明与开发者命令。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/002-v1/plan.md",
+    ".ai-delivery/features/002-v1/runtime/deployment.json",
+    "docs/deployment.json",
+    "docs/dependencies.json"
+  ],
+  "narrowings": []
+}
