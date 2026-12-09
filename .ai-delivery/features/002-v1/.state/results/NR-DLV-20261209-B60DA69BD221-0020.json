@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "stepId": "system-current",
+  "result": "done",
+  "summary": "分支上原无系统现状，已按代码新建 .ai-delivery/system-current.md，记录首页服务 web 的模块、技术栈、命令、依赖与部署配置、HTTP 接口与页面结构样式、约定、测试及只供测试的开关，每条附出处。",
+  "asks": [],
+  "outputs": [".ai-delivery/system-current.md"]
+}
