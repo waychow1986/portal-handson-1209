@@ -1,0 +1,10 @@
+{
+  "deliveryId": "DLV-20261210-771316BFE248",
+  "title": "Add a welcome line above the copyright notice on the home page",
+  "requirement": "Platform check (spec 061 T002): a pull request carrying the trigger label should become a requirement item and a delivery, and the label should be removed.\n\n合并请求：https://github.com/waychow1986/portal-handson-1209/pull/6",
+  "note": "Platform check (spec 061 T002): a pull request carrying the trigger label should become a requirement item and a delivery, and the label should be removed.\n\n合并请求：https://github.com/waychow1986/portal-handson-1209/pull/6",
+  "materials": [ ],
+  "scope": null,
+  "changeRequest": null,
+  "requestedBy": "platform"
+}
